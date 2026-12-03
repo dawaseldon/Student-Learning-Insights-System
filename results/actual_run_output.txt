@@ -1,0 +1,193 @@
+Dataset loaded successfully!
+Number of records: 6607
+Number of columns: 20
+
+Column names:
+['Hours_Studied', 'Attendance', 'Parental_Involvement', 'Access_to_Resources', 'Extracurricular_Activities', 'Sleep_Hours', 'Previous_Scores', 'Motivation_Level', 'Internet_Access', 'Tutoring_Sessions', 'Family_Income', 'Teacher_Quality', 'School_Type', 'Peer_Influence', 'Physical_Activity', 'Learning_Disabilities', 'Parental_Education_Level', 'Distance_from_Home', 'Gender', 'Exam_Score']
+
+Data types:
+Hours_Studied                 int64
+Attendance                    int64
+Parental_Involvement            str
+Access_to_Resources             str
+Extracurricular_Activities      str
+Sleep_Hours                   int64
+Previous_Scores               int64
+Motivation_Level                str
+Internet_Access                 str
+Tutoring_Sessions             int64
+Family_Income                   str
+Teacher_Quality                 str
+School_Type                     str
+Peer_Influence                  str
+Physical_Activity             int64
+Learning_Disabilities           str
+Parental_Education_Level        str
+Distance_from_Home              str
+Gender                          str
+Exam_Score                    int64
+
+Missing values:
+Hours_Studied                  0
+Attendance                     0
+Parental_Involvement           0
+Access_to_Resources            0
+Extracurricular_Activities     0
+Sleep_Hours                    0
+Previous_Scores                0
+Motivation_Level               0
+Internet_Access                0
+Tutoring_Sessions              0
+Family_Income                  0
+Teacher_Quality               78
+School_Type                    0
+Peer_Influence                 0
+Physical_Activity              0
+Learning_Disabilities          0
+Parental_Education_Level      90
+Distance_from_Home            67
+Gender                         0
+Exam_Score                     0
+
+Missing values total: 235
+Columns with missing values: {'Teacher_Quality': 78, 'Parental_Education_Level': 90, 'Distance_from_Home': 67}
+
+Statistical summary (numeric):
+                    count       mean        std   min   25%   50%   75%    max
+Hours_Studied      6607.0  19.975329   5.990594   1.0  16.0  20.0  24.0   44.0
+Attendance         6607.0  79.977448  11.547475  60.0  70.0  80.0  90.0  100.0
+Sleep_Hours        6607.0   7.029060   1.468120   4.0   6.0   7.0   8.0   10.0
+Previous_Scores    6607.0  75.070531  14.399784  50.0  63.0  75.0  88.0  100.0
+Tutoring_Sessions  6607.0   1.493719   1.230570   0.0   1.0   1.0   2.0    8.0
+Physical_Activity  6607.0   2.967610   1.031231   0.0   2.0   3.0   4.0    6.0
+Exam_Score         6607.0  67.235659   3.890456  55.0  65.0  67.0  69.0  101.0
+
+Statistical summary (categorical):
+                           count unique          top  freq
+Parental_Involvement        6607      3       Medium  3362
+Access_to_Resources         6607      3       Medium  3319
+Extracurricular_Activities  6607      2          Yes  3938
+Motivation_Level            6607      3       Medium  3351
+Internet_Access             6607      2          Yes  6108
+Family_Income               6607      3          Low  2672
+Teacher_Quality             6529      3       Medium  3925
+School_Type                 6607      2       Public  4598
+Peer_Influence              6607      3     Positive  2638
+Learning_Disabilities       6607      2           No  5912
+Parental_Education_Level    6517      3  High School  3223
+Distance_from_Home          6540      3         Near  3884
+Gender                      6607      2         Male  3814
+
+Duplicate records: 0
+Dataset shape after removing duplicates: (6607, 20)
+
+Numerical columns: ['Hours_Studied', 'Attendance', 'Sleep_Hours', 'Previous_Scores', 'Tutoring_Sessions', 'Physical_Activity', 'Exam_Score']
+Categorical columns: ['Parental_Involvement', 'Access_to_Resources', 'Extracurricular_Activities', 'Motivation_Level', 'Internet_Access', 'Family_Income', 'Teacher_Quality', 'School_Type', 'Peer_Influence', 'Learning_Disabilities', 'Parental_Education_Level', 'Distance_from_Home', 'Gender']
+Missing values after cleaning: 0
+
+EXAMINATION SCORE STATISTICS
+========================================
+Mean: 67.24
+Median: 67.0
+Mode: 68
+Standard deviation: 3.89
+Minimum: 55
+Maximum: 101
+25th percentile: 65.0
+75th percentile: 69.0
+Skewness: 1.645
+
+Correlation of each numeric variable with Exam_Score:
+Attendance           0.581
+Hours_Studied        0.445
+Previous_Scores      0.175
+Tutoring_Sessions    0.157
+Physical_Activity    0.028
+Sleep_Hours         -0.017
+
+Mean exam score by Access_to_Resources:
+Access_to_Resources
+High      68.09
+Low       66.20
+Medium    67.13
+
+Mean exam score by Motivation_Level:
+Motivation_Level
+High      67.70
+Low       66.75
+Medium    67.33
+
+Mean exam score by Tutoring_Sessions:
+Tutoring_Sessions
+0    66.49
+1    66.98
+2    67.57
+3    67.89
+4    68.23
+5    69.07
+6    71.67
+7    69.86
+8    69.00
+
+Mean exam score by Sleep_Hours:
+Sleep_Hours
+4     67.63
+5     67.30
+6     67.19
+7     67.24
+8     67.22
+9     67.15
+10    67.14
+
+Mean exam score by Parental_Involvement:
+Parental_Involvement
+High      68.09
+Low       66.36
+Medium    67.10
+
+Mean exam score by School_Type:
+School_Type
+Private    67.29
+Public     67.21
+
+Mean exam score by Gender:
+Gender
+Female    67.24
+Male      67.23
+
+Input features: 19
+Target variable: Exam_Score
+Training records: 5285
+Testing records: 1322
+Train target mean: 67.22 | Test target mean: 67.32
+
+MODEL EVALUATION (test set, n=1322):
+                  Model   MAE  RMSE     R2
+Baseline (predict mean) 2.823 3.761 -0.001
+      Linear Regression 0.452 1.804  0.770
+          Decision Tree 1.592 2.538  0.544
+          Random Forest 1.146 2.185  0.662
+Linear Regression: train R2 = 0.717 | test R2 = 0.770
+Decision Tree: train R2 = 0.547 | test R2 = 0.544
+Random Forest: train R2 = 0.908 | test R2 = 0.662
+
+Random Forest feature importances (top 15):
+                              Feature  Importance
+                           Attendance      0.3958
+                        Hours_Studied      0.2484
+                      Previous_Scores      0.0804
+                    Tutoring_Sessions      0.0294
+                          Sleep_Hours      0.0232
+                    Physical_Activity      0.0228
+             Access_to_Resources_High      0.0186
+            Parental_Involvement_High      0.0174
+             Parental_Involvement_Low      0.0140
+                   Family_Income_High      0.0105
+              Access_to_Resources_Low      0.0105
+Parental_Education_Level_Postgraduate      0.0090
+              Peer_Influence_Negative      0.0071
+               Distance_from_Home_Far      0.0071
+                Motivation_Level_High      0.0067
+
+Demo widget prediction (Linear Regression, Hours=20, Attendance=80, Sleep=7, Prev=75, Tutoring=1, PhysAct=3, defaults):
+Estimated examination score: 67.03
